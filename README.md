@@ -36,14 +36,14 @@ I am a **Computer Engineering** graduate from **İstanbul Nişantaşı Üniversi
 
 * Modeled real-world **Beşiktaş urban traffic flows** in **SUMO** using **Python** to build AI-assisted signal control simulations.
 * Optimized traffic signalization via **Reinforcement Learning**, achieving up to a **49% improvement** in overall traffic flow efficiency.
-* Designed automated performance metric reporting pipelines in **MS SQL Server** to make optimization results measurable and traceable.
+* Designed automated performance metric reporting pipelines in **MSSQL Server** to make optimization results measurable and traceable.
 
 ---
 
 ### 🚀 Featured Projects
 
 #### 🎮 Game Library Management System
-`Python` `Tkinter` `MySQL` `CRUD`
+`Python` `Tkinter` `MSSQL` `CRUD`
 * Developed a desktop GUI application using **Python (Tkinter)** for organizing and managing personal game libraries.
 * Implemented full **MySQL** database integration with complete **CRUD** operations and data integrity/security protocols.
 
@@ -61,7 +61,6 @@ I am a **Computer Engineering** graduate from **İstanbul Nişantaşı Üniversi
 **Databases & Tools**
 
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
